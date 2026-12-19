@@ -1,0 +1,10 @@
+{
+  "github_queries": [
+    "topic:hyperos-theme",
+    "topic:miui-theme mtz",
+    "\"hyperos\" \"mtz\" in:name,description"
+  ],
+  "custom_json_feeds": [],
+  "max_repos_per_query": 20,
+  "excluded_repos": []
+}

@@ -1,0 +1,708 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-19T21:54:15Z",
+  "sourceSummary": "Otomatik açık kaynak taraması + HyperOSThemes JSON katalog (23 tema)",
+  "categories": [
+    "AMOLED",
+    "Genel",
+    "Kilit Ekranı",
+    "Kontrol Merkezi",
+    "Koyu Mod",
+    "Material",
+    "Minimal",
+    "Renkli",
+    "iOS Tarzı",
+    "İkon Paketi"
+  ],
+  "themes": [
+    {
+      "id": "curated-obsidian-hyper",
+      "title": "Obsidian Hyper",
+      "author": "HyperOSThemes Topluluk",
+      "description": "Tam siyah AMOLED arka plan, ince yarı saydam kontrol merkezi kartları ve göz yormayan minimalist ikon seti. Örnek katalog girdisi.",
+      "categories": [
+        "AMOLED",
+        "Koyu Mod",
+        "Minimal"
+      ],
+      "tags": [
+        "amoled",
+        "dark",
+        "minimal",
+        "hyperos"
+      ],
+      "version": "2.1.0",
+      "romSupport": "Global & Çin",
+      "sourceType": "CURATED",
+      "sourceName": "Örnek Katalog",
+      "license": "Ücretsiz",
+      "stars": 1240,
+      "fileSizeBytes": 18454937,
+      "updatedAt": "2026-12-15",
+      "previewImages": [],
+      "downloadUrl": "",
+      "storeUrl": "",
+      "repoUrl": "",
+      "accentHex": "#1E88E5",
+      "secondaryHex": "#0D1117"
+    },
+    {
+      "id": "curated-liquid-glass-os",
+      "title": "Liquid Glass OS",
+      "author": "Tasarım Kolektifi",
+      "description": "Buzlu cam efektli kontrol merkezi, yumuşak köşeli ikonlar ve derinlik efektli kilit ekranı düzeni. Örnek katalog girdisi.",
+      "categories": [
+        "iOS Tarzı",
+        "Kilit Ekranı",
+        "Kontrol Merkezi"
+      ],
+      "tags": [
+        "glass",
+        "ios",
+        "blur",
+        "lockscreen"
+      ],
+      "version": "1.8.4",
+      "romSupport": "Global",
+      "sourceType": "CURATED",
+      "sourceName": "Örnek Katalog",
+      "license": "Ücretsiz",
+      "stars": 980,
+      "fileSizeBytes": 24117248,
+      "updatedAt": "2026-12-12",
+      "previewImages": [],
+      "downloadUrl": "",
+      "storeUrl": "",
+      "repoUrl": "",
+      "accentHex": "#7C4DFF",
+      "secondaryHex": "#1A1B2E"
+    },
+    {
+      "id": "curated-nord-minimal",
+      "title": "Nord Minimal",
+      "author": "Açık Tema Grubu",
+      "description": "Soğuk İskandinav renk paleti, sade tipografi ve dikkat dağıtmayan simgelerle günlük kullanıma uygun hafif tema. Örnek katalog girdisi.",
+      "categories": [
+        "Minimal",
+        "İkon Paketi"
+      ],
+      "tags": [
+        "nord",
+        "clean",
+        "icons",
+        "pastel"
+      ],
+      "version": "1.4.0",
+      "romSupport": "Global & Çin",
+      "sourceType": "CURATED",
+      "sourceName": "Örnek Katalog",
+      "license": "MIT",
+      "stars": 815,
+      "fileSizeBytes": 11534336,
+      "updatedAt": "2026-12-10",
+      "previewImages": [],
+      "downloadUrl": "",
+      "storeUrl": "",
+      "repoUrl": "",
+      "accentHex": "#5E81AC",
+      "secondaryHex": "#2E3440"
+    },
+    {
+      "id": "curated-monet-pixel",
+      "title": "Monet Pixel UI",
+      "author": "Açık Kaynak Ekibi",
+      "description": "Material You çizgilerine yakın dinamik ikon yapısı, yuvarlak bildirim kartları ve ferah ayarlar arayüzü. Örnek katalog girdisi.",
+      "categories": [
+        "Material",
+        "Minimal",
+        "Kontrol Merkezi"
+      ],
+      "tags": [
+        "material",
+        "pixel",
+        "monet",
+        "aosp"
+      ],
+      "version": "3.0.2",
+      "romSupport": "Global",
+      "sourceType": "CURATED",
+      "sourceName": "Örnek Katalog",
+      "license": "Apache-2.0",
+      "stars": 740,
+      "fileSizeBytes": 15728640,
+      "updatedAt": "2026-12-08",
+      "previewImages": [],
+      "downloadUrl": "",
+      "storeUrl": "",
+      "repoUrl": "",
+      "accentHex": "#00897B",
+      "secondaryHex": "#102A26"
+    },
+    {
+      "id": "curated-cyber-pulse",
+      "title": "Cyber Pulse",
+      "author": "Neon Studio",
+      "description": "Canlı magenta ve cyan vurgular, kontrastlı saat widget'ı ve koyu modda öne çıkan neon ikon çerçeveleri. Örnek katalog girdisi.",
+      "categories": [
+        "Renkli",
+        "Koyu Mod",
+        "Kilit Ekranı"
+      ],
+      "tags": [
+        "neon",
+        "cyber",
+        "vibrant",
+        "aod"
+      ],
+      "version": "1.2.1",
+      "romSupport": "Çin ROM",
+      "sourceType": "CURATED",
+      "sourceName": "Örnek Katalog",
+      "license": "Ücretsiz",
+      "stars": 620,
+      "fileSizeBytes": 28311552,
+      "updatedAt": "2026-12-05",
+      "previewImages": [],
+      "downloadUrl": "",
+      "storeUrl": "",
+      "repoUrl": "",
+      "accentHex": "#E91E63",
+      "secondaryHex": "#140D20"
+    },
+    {
+      "id": "curated-graphite-icons",
+      "title": "Graphite Pro İkon",
+      "author": "İkon Atölyesi",
+      "description": "Yüksek çözünürlüklü 1200+ yeniden çizilmiş ikon, sade klasör görünümü ve HyperOS uyumlu bildirim rozetleri. Örnek katalog girdisi.",
+      "categories": [
+        "İkon Paketi",
+        "Koyu Mod",
+        "AMOLED"
+      ],
+      "tags": [
+        "icons",
+        "graphite",
+        "dark",
+        "pack"
+      ],
+      "version": "2.5.0",
+      "romSupport": "Global & Çin",
+      "sourceType": "CURATED",
+      "sourceName": "Örnek Katalog",
+      "license": "CC-BY-4.0",
+      "stars": 560,
+      "fileSizeBytes": 14680064,
+      "updatedAt": "2026-12-02",
+      "previewImages": [],
+      "downloadUrl": "",
+      "storeUrl": "",
+      "repoUrl": "",
+      "accentHex": "#546E7A",
+      "secondaryHex": "#15191C"
+    },
+    {
+      "id": "gh-glmboys-hyperos-mtz-studio",
+      "title": "HyperOS MTZ Studio",
+      "author": "GLMBOYS",
+      "description": "Modern, powerful MTZ theme composer, component mixer, and DRM protection studio for Xiaomi HyperOS devices.",
+      "categories": [
+        "Material"
+      ],
+      "tags": [
+        "android",
+        "hyperos",
+        "jetpack-compose",
+        "lsposed",
+        "material",
+        "material3",
+        "miui"
+      ],
+      "version": "v5.7.5",
+      "romSupport": "Belirtilmedi",
+      "sourceType": "OPEN_SOURCE",
+      "sourceName": "GitHub",
+      "license": "Açık Kaynak",
+      "stars": 49,
+      "fileSizeBytes": 0,
+      "updatedAt": "2026-11-24",
+      "previewImages": [
+        "https://opengraph.githubassets.com/1/GLMBOYS/HyperOS-MTZ-Studio"
+      ],
+      "downloadUrl": "",
+      "storeUrl": "",
+      "repoUrl": "https://github.com/GLMBOYS/HyperOS-MTZ-Studio"
+    },
+    {
+      "id": "gh-bdhay-miui-hyperos-theme-editor",
+      "title": "MIUI HyperOS Theme Editor",
+      "author": "bdhay",
+      "description": "Links to the official Theme Editor downloads by Xiaomi [2026-01-22]",
+      "categories": [
+        "Genel"
+      ],
+      "tags": [
+        "genel",
+        "hyperos",
+        "miui",
+        "miui-rom",
+        "miui-theme",
+        "mtz",
+        "theme-editor"
+      ],
+      "version": "main",
+      "romSupport": "Belirtilmedi",
+      "sourceType": "OPEN_SOURCE",
+      "sourceName": "GitHub",
+      "license": "Açık Kaynak",
+      "stars": 19,
+      "fileSizeBytes": 0,
+      "updatedAt": "2026-10-30",
+      "previewImages": [
+        "https://opengraph.githubassets.com/1/bdhay/MIUI-HyperOS-Theme-Editor"
+      ],
+      "downloadUrl": "",
+      "storeUrl": "",
+      "repoUrl": "https://github.com/bdhay/MIUI-HyperOS-Theme-Editor"
+    },
+    {
+      "id": "gh-purainity-miui-perfect-icons",
+      "title": "Miui perfect icons",
+      "author": "purainity",
+      "description": "MIUI 完美图标计划 一个面向 HyperOS / MIUI 桌面的完美图标本地打包客户端，为第三方应用补全分层与动态图标，直接从 GitHub 获取图标资源并在本地装配生成 MTZ 主题包与 Magisk 模块 ZIP，采用 Material Design 3 界面，单 APK 打包，产出到文件即止。",
+      "categories": [
+        "İkon Paketi",
+        "Material"
+      ],
+      "tags": [
+        "android",
+        "app-icon",
+        "app-icon-changer",
+        "app-icon-generator",
+        "app-icons",
+        "app-logo",
+        "i̇kon paketi",
+        "material"
+      ],
+      "version": "1.3",
+      "romSupport": "Belirtilmedi",
+      "sourceType": "OPEN_SOURCE",
+      "sourceName": "GitHub",
+      "license": "GPL-3.0",
+      "stars": 17,
+      "fileSizeBytes": 0,
+      "updatedAt": "2026-12-19",
+      "previewImages": [
+        "https://opengraph.githubassets.com/1/purainity/miui-perfect-icons"
+      ],
+      "downloadUrl": "",
+      "storeUrl": "",
+      "repoUrl": "https://github.com/purainity/miui-perfect-icons"
+    },
+    {
+      "id": "gh-purainity-miui-theme-extension",
+      "title": "Miui theme extension",
+      "author": "purainity",
+      "description": "MIUI 主题扩展 一个面向 MIUI 主题壁纸的 Xposed 增强模块，提供 MIUI 主题破解、第三方 mtz 主题应用、付费大图标与小组件解锁、付费标识隐藏及商店去广告能力。模块自带 Material Design 3 配置界面，单 APK 打包，基于 legacy Xposed API。",
+      "categories": [
+        "Material"
+      ],
+      "tags": [
+        "lsposed",
+        "lsposed-module",
+        "material",
+        "miui",
+        "miui-theme",
+        "miui-widgets",
+        "miui12"
+      ],
+      "version": "2.0",
+      "romSupport": "Belirtilmedi",
+      "sourceType": "OPEN_SOURCE",
+      "sourceName": "GitHub",
+      "license": "GPL-3.0",
+      "stars": 6,
+      "fileSizeBytes": 0,
+      "updatedAt": "2026-12-19",
+      "previewImages": [
+        "https://opengraph.githubassets.com/1/purainity/miui-theme-extension"
+      ],
+      "downloadUrl": "",
+      "storeUrl": "",
+      "repoUrl": "https://github.com/purainity/miui-theme-extension"
+    },
+    {
+      "id": "gh-adiker-iconpack-to-mtz",
+      "title": "IconPack to MTZ",
+      "author": "Adiker",
+      "description": "Local Android converter from icon-pack APKs to MIUI and HyperOS MTZ themes",
+      "categories": [
+        "İkon Paketi"
+      ],
+      "tags": [
+        "android",
+        "arcticons",
+        "hyperos",
+        "icon-pack",
+        "i̇kon paketi",
+        "jetpack-compose",
+        "kotlin"
+      ],
+      "version": "main",
+      "romSupport": "Belirtilmedi",
+      "sourceType": "OPEN_SOURCE",
+      "sourceName": "GitHub",
+      "license": "Apache-2.0",
+      "stars": 3,
+      "fileSizeBytes": 0,
+      "updatedAt": "2026-12-14",
+      "previewImages": [
+        "https://opengraph.githubassets.com/1/Adiker/IconPack-to-MTZ"
+      ],
+      "downloadUrl": "",
+      "storeUrl": "",
+      "repoUrl": "https://github.com/Adiker/IconPack-to-MTZ"
+    },
+    {
+      "id": "gh-jmjaj-mi-theme-studio",
+      "title": "Mi theme studio",
+      "author": "JMJAJ",
+      "description": "Free MIUI / HyperOS theme editor and maker for Windows. Open, edit, preview and export .mtz theme packages for Xiaomi, Redmi and POCO phones..",
+      "categories": [
+        "Genel"
+      ],
+      "tags": [
+        "adb",
+        "android-themes",
+        "desktop-application",
+        "genel",
+        "hyperos",
+        "hyperos-themes",
+        "maml"
+      ],
+      "version": "v0.6.9",
+      "romSupport": "Belirtilmedi",
+      "sourceType": "OPEN_SOURCE",
+      "sourceName": "GitHub",
+      "license": "Topluluk Lisansı",
+      "stars": 3,
+      "fileSizeBytes": 13741133,
+      "updatedAt": "2026-12-06",
+      "previewImages": [
+        "https://opengraph.githubassets.com/1/JMJAJ/mi-theme-studio"
+      ],
+      "downloadUrl": "https://github.com/JMJAJ/mi-theme-studio/releases/download/v0.6.9/Mi.Theme.Studio_0.6.9_x64-portable.zip",
+      "storeUrl": "",
+      "repoUrl": "https://github.com/JMJAJ/mi-theme-studio"
+    },
+    {
+      "id": "gh-jinyuzerothree-collab-hyper-ice-cream",
+      "title": "Hyper Ice Cream",
+      "author": "jinyuzerothree-collab",
+      "description": "HyperOS 平板主题直装工具：通过 Root 将 MTZ 主题组件直接部署到系统主题目录",
+      "categories": [
+        "Genel"
+      ],
+      "tags": [
+        "genel"
+      ],
+      "version": "v3.2-beta3",
+      "romSupport": "Belirtilmedi",
+      "sourceType": "OPEN_SOURCE",
+      "sourceName": "GitHub",
+      "license": "MIT",
+      "stars": 3,
+      "fileSizeBytes": 0,
+      "updatedAt": "2026-10-06",
+      "previewImages": [
+        "https://opengraph.githubassets.com/1/jinyuzerothree-collab/Hyper-Ice-Cream"
+      ],
+      "downloadUrl": "",
+      "storeUrl": "",
+      "repoUrl": "https://github.com/jinyuzerothree-collab/Hyper-Ice-Cream"
+    },
+    {
+      "id": "gh-buhuishuajidexiaobai-xiaomi-bootanim-maker",
+      "title": "Xiaomi bootanim maker",
+      "author": "buhuishuajidexiaobai",
+      "description": "把视频一键转换成小米/红米（MIUI / HyperOS）可导入的开机动画主题包 (.mtz) | Convert video into Xiaomi/Redmi MIUI & HyperOS boot animation .mtz package",
+      "categories": [
+        "Genel"
+      ],
+      "tags": [
+        "bootanimation",
+        "ffmpeg",
+        "genel",
+        "hyperos",
+        "miui",
+        "mtz",
+        "python"
+      ],
+      "version": "v1.0.0",
+      "romSupport": "Belirtilmedi",
+      "sourceType": "OPEN_SOURCE",
+      "sourceName": "GitHub",
+      "license": "MIT",
+      "stars": 2,
+      "fileSizeBytes": 12470726,
+      "updatedAt": "2026-10-08",
+      "previewImages": [
+        "https://opengraph.githubassets.com/1/buhuishuajidexiaobai/xiaomi-bootanim-maker"
+      ],
+      "downloadUrl": "https://github.com/buhuishuajidexiaobai/xiaomi-bootanim-maker/releases/download/v1.0.0/XiaomiBootAnimMaker-v1.0.0-win64.zip",
+      "storeUrl": "",
+      "repoUrl": "https://github.com/buhuishuajidexiaobai/xiaomi-bootanim-maker"
+    },
+    {
+      "id": "gh-aubadev-aurora-studio",
+      "title": "Aurora Studio",
+      "author": "aubadev",
+      "description": "Hyperos MTZ Theme Editor",
+      "categories": [
+        "Genel"
+      ],
+      "tags": [
+        "genel"
+      ],
+      "version": "main",
+      "romSupport": "Belirtilmedi",
+      "sourceType": "OPEN_SOURCE",
+      "sourceName": "GitHub",
+      "license": "Açık Kaynak",
+      "stars": 2,
+      "fileSizeBytes": 0,
+      "updatedAt": "2026-09-04",
+      "previewImages": [
+        "https://opengraph.githubassets.com/1/aubadev/Aurora-Studio"
+      ],
+      "downloadUrl": "",
+      "storeUrl": "",
+      "repoUrl": "https://github.com/aubadev/Aurora-Studio"
+    },
+    {
+      "id": "gh-choicezero-mtz-applier",
+      "title": "Mtz applier",
+      "author": "ChoiceZero",
+      "description": "Applies HyperOS/MIUI .mtz themes through the Themes app, like MTZ Tester",
+      "categories": [
+        "Genel"
+      ],
+      "tags": [
+        "genel"
+      ],
+      "version": "v1.0.0",
+      "romSupport": "Belirtilmedi",
+      "sourceType": "OPEN_SOURCE",
+      "sourceName": "GitHub",
+      "license": "Açık Kaynak",
+      "stars": 1,
+      "fileSizeBytes": 0,
+      "updatedAt": "2026-12-19",
+      "previewImages": [
+        "https://opengraph.githubassets.com/1/ChoiceZero/mtz-applier"
+      ],
+      "downloadUrl": "",
+      "storeUrl": "",
+      "repoUrl": "https://github.com/ChoiceZero/mtz-applier"
+    },
+    {
+      "id": "gh-cheney34-pingfang-sfpro-mtz",
+      "title": "PingFang SFPro MTZ",
+      "author": "Cheney34",
+      "description": "苹方 SF Pro · MIUI/HyperOS 字体主题：中文苹方 + 西文 SF Pro，单文件变量字体（wght 150-700）。仅含构建脚本，不分发字体二进制。",
+      "categories": [
+        "Genel"
+      ],
+      "tags": [
+        "font",
+        "fonttools",
+        "genel",
+        "hyperos",
+        "miui",
+        "mtz",
+        "pingfang"
+      ],
+      "version": "v1.0.0-demo",
+      "romSupport": "Belirtilmedi",
+      "sourceType": "OPEN_SOURCE",
+      "sourceName": "GitHub",
+      "license": "Topluluk Lisansı",
+      "stars": 1,
+      "fileSizeBytes": 22226186,
+      "updatedAt": "2026-11-06",
+      "previewImages": [
+        "https://opengraph.githubassets.com/1/Cheney34/PingFang-SFPro-MTZ"
+      ],
+      "downloadUrl": "https://github.com/Cheney34/PingFang-SFPro-MTZ/releases/download/v1.0.0-demo/PingFang-SFPro_v1.0.mtz",
+      "storeUrl": "",
+      "repoUrl": "https://github.com/Cheney34/PingFang-SFPro-MTZ"
+    },
+    {
+      "id": "gh-jaow07-hyperthemestudio",
+      "title": "HyperThemeStudio",
+      "author": "jaow07",
+      "description": "No-root HyperOS/MIUI icon extractor (system + user apps) and MTZ theme/icon pack builder & installer via Shizuku",
+      "categories": [
+        "İkon Paketi"
+      ],
+      "tags": [
+        "i̇kon paketi"
+      ],
+      "version": "main",
+      "romSupport": "Belirtilmedi",
+      "sourceType": "OPEN_SOURCE",
+      "sourceName": "GitHub",
+      "license": "Açık Kaynak",
+      "stars": 0,
+      "fileSizeBytes": 0,
+      "updatedAt": "2026-12-18",
+      "previewImages": [
+        "https://opengraph.githubassets.com/1/jaow07/HyperThemeStudio"
+      ],
+      "downloadUrl": "",
+      "storeUrl": "",
+      "repoUrl": "https://github.com/jaow07/HyperThemeStudio"
+    },
+    {
+      "id": "gh-zhangswings-hyperos-font-mtz",
+      "title": "Hyperos font mtz",
+      "author": "zhangswings",
+      "description": "Turn any TTF/OTF font into a HyperOS/MIUI MTZ theme and install it without root — scripts + agent skill",
+      "categories": [
+        "Genel"
+      ],
+      "tags": [
+        "genel"
+      ],
+      "version": "v1.0.0",
+      "romSupport": "Belirtilmedi",
+      "sourceType": "OPEN_SOURCE",
+      "sourceName": "GitHub",
+      "license": "MIT",
+      "stars": 0,
+      "fileSizeBytes": 13270894,
+      "updatedAt": "2026-12-17",
+      "previewImages": [
+        "https://opengraph.githubassets.com/1/zhangswings/hyperos-font-mtz"
+      ],
+      "downloadUrl": "https://github.com/zhangswings/hyperos-font-mtz/releases/download/v1.0.0/LXGWWenKai.mtz",
+      "storeUrl": "",
+      "repoUrl": "https://github.com/zhangswings/hyperos-font-mtz"
+    },
+    {
+      "id": "gh-mcxiaochenn-hyperdusk",
+      "title": "HyperDusk",
+      "author": "mcxiaochenn",
+      "description": "面向 HyperOS 4 / Android 17 的纯原生 libxposed 模块：扩展「背部轻敲 → 手电筒」「双击音量上键」手势与本地 .mtz 主题导入，内置双通道更新与 MIUIX 界面。",
+      "categories": [
+        "Genel"
+      ],
+      "tags": [
+        "android",
+        "genel",
+        "gesture",
+        "hyperos",
+        "kotlin",
+        "libxposed",
+        "lsposed"
+      ],
+      "version": "v0.1.3",
+      "romSupport": "Belirtilmedi",
+      "sourceType": "OPEN_SOURCE",
+      "sourceName": "GitHub",
+      "license": "AGPL-3.0",
+      "stars": 0,
+      "fileSizeBytes": 0,
+      "updatedAt": "2026-12-17",
+      "previewImages": [
+        "https://opengraph.githubassets.com/1/mcxiaochenn/HyperDusk"
+      ],
+      "downloadUrl": "",
+      "storeUrl": "",
+      "repoUrl": "https://github.com/mcxiaochenn/HyperDusk"
+    },
+    {
+      "id": "gh-mcxiaochenn-mtz-themes",
+      "title": "Mtz themes",
+      "author": "mcxiaochenn",
+      "description": "个人魔改与收集的小米 MTZ 主题包存档（MIUI / HyperOS），含安装与适配说明；不附开源许可证。",
+      "categories": [
+        "Genel"
+      ],
+      "tags": [
+        "genel",
+        "hyperos",
+        "hyperos-theme",
+        "miui",
+        "miui-theme",
+        "mtz",
+        "themes"
+      ],
+      "version": "main",
+      "romSupport": "Belirtilmedi",
+      "sourceType": "OPEN_SOURCE",
+      "sourceName": "GitHub",
+      "license": "Açık Kaynak",
+      "stars": 0,
+      "fileSizeBytes": 0,
+      "updatedAt": "2026-11-29",
+      "previewImages": [
+        "https://opengraph.githubassets.com/1/mcxiaochenn/mtz-themes"
+      ],
+      "downloadUrl": "",
+      "storeUrl": "",
+      "repoUrl": "https://github.com/mcxiaochenn/mtz-themes"
+    },
+    {
+      "id": "gh-ra1nify-iconpack2mtz",
+      "title": "Iconpack2mtz",
+      "author": "Ra1nify",
+      "description": "convert iconpack to mtz aka.HyperOS theme format",
+      "categories": [
+        "İkon Paketi"
+      ],
+      "tags": [
+        "i̇kon paketi"
+      ],
+      "version": "main",
+      "romSupport": "Belirtilmedi",
+      "sourceType": "OPEN_SOURCE",
+      "sourceName": "GitHub",
+      "license": "Açık Kaynak",
+      "stars": 0,
+      "fileSizeBytes": 0,
+      "updatedAt": "2026-11-05",
+      "previewImages": [
+        "https://opengraph.githubassets.com/1/Ra1nify/iconpack2mtz"
+      ],
+      "downloadUrl": "",
+      "storeUrl": "",
+      "repoUrl": "https://github.com/Ra1nify/iconpack2mtz"
+    },
+    {
+      "id": "gh-hyperos-themes-download",
+      "title": "Download",
+      "author": "hyperos-themes",
+      "description": "Latest HyperOS Themes, Xiaomi Themes,MIUI Themes, and mtz Themes directory",
+      "categories": [
+        "Genel"
+      ],
+      "tags": [
+        "genel"
+      ],
+      "version": "main",
+      "romSupport": "Belirtilmedi",
+      "sourceType": "OPEN_SOURCE",
+      "sourceName": "GitHub",
+      "license": "MIT",
+      "stars": 0,
+      "fileSizeBytes": 0,
+      "updatedAt": "2025-12-04",
+      "previewImages": [
+        "https://opengraph.githubassets.com/1/hyperos-themes/download"
+      ],
+      "downloadUrl": "",
+      "storeUrl": "",
+      "repoUrl": "https://github.com/hyperos-themes/download"
+    }
+  ]
+}
