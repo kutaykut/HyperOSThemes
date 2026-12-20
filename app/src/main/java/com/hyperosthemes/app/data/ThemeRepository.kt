@@ -25,14 +25,14 @@ class ThemeRepository(private val context: Context) {
     private val downloadsMetaFile = File(context.filesDir, "downloads_meta.json")
 
     fun getRemoteCatalogUrl(): String =
-        prefs.getString(KEY_REMOTE_URL, "") ?: ""
+        prefs.getString(KEY_REMOTE_URL, DEFAULT_REMOTE_CATALOG_URL) ?: DEFAULT_REMOTE_CATALOG_URL
 
     fun setRemoteCatalogUrl(url: String) {
         prefs.edit().putString(KEY_REMOTE_URL, url.trim()).apply()
     }
 
     fun isLiveGitHubScanEnabled(): Boolean =
-        prefs.getBoolean(KEY_LIVE_GITHUB, true)
+        prefs.getBoolean(KEY_LIVE_GITHUB, false)
 
     fun setLiveGitHubScanEnabled(enabled: Boolean) {
         prefs.edit().putBoolean(KEY_LIVE_GITHUB, enabled).apply()
@@ -209,9 +209,16 @@ class ThemeRepository(private val context: Context) {
     }
 
     private fun fetchLiveOpenSourceThemes(): List<ThemeItem> {
+        val excluded = listOf(
+            "editor", "studio", "maker", "builder", "converter", "extractor",
+            "xposed", "lsposed", "libxposed", "applier", "tester", "patcher",
+            "bootanim", "crack", "unlock", "composer", "plugin", "extension",
+            "magisk", "iconpack2mtz", "iconpack-to-mtz", "downloader", "generator",
+            "directory", "module", "font-mtz", "perfect-icons"
+        )
         val queries = listOf(
-            "topic:hyperos-theme",
-            "topic:miui-theme mtz"
+            "\"hyperos\" \"mtz\" theme in:name,description",
+            "\"miui\" \"mtz\" theme in:name,description"
         )
         val found = linkedMapOf<String, ThemeItem>()
         for (query in queries) {
@@ -220,7 +227,7 @@ class ThemeRepository(private val context: Context) {
             val req = Request.Builder()
                 .url(url)
                 .header("Accept", "application/vnd.github+json")
-                .header("User-Agent", "HyperOSThemes-Android/1.0")
+                .header("User-Agent", "HyperOSThemes-Android/2.0")
                 .build()
             runCatching {
                 client.newCall(req).execute().use { resp ->
@@ -231,7 +238,11 @@ class ThemeRepository(private val context: Context) {
                     for (i in 0 until items.length()) {
                         val repo = items.getJSONObject(i)
                         if (repo.optBoolean("archived", false)) continue
-                        val theme = mapGitHubRepo(repo) ?: continue
+                        val fullName = repo.optString("full_name")
+                        val desc = repo.optString("description", "")
+                        val checkText = "$fullName $desc".lowercase()
+                        if (excluded.any { it in checkText }) continue
+                        val theme = mapGitHubRepoWithPreviews(repo) ?: continue
                         found.putIfAbsent(theme.id, theme)
                     }
                 }
@@ -240,20 +251,56 @@ class ThemeRepository(private val context: Context) {
         return found.values.toList()
     }
 
-    private fun mapGitHubRepo(repo: JSONObject): ThemeItem? {
+    private fun mapGitHubRepoWithPreviews(repo: JSONObject): ThemeItem? {
         val fullName = repo.optString("full_name").trim()
         if (fullName.isEmpty()) return null
+        val branch = repo.optString("default_branch", "main").ifBlank { "main" }
+        val treeUrl = "https://api.github.com/repos/$fullName/git/trees/$branch?recursive=1"
+        val treeReq = Request.Builder()
+            .url(treeUrl)
+            .header("Accept", "application/vnd.github+json")
+            .header("User-Agent", "HyperOSThemes-Android/2.0")
+            .build()
+
+        val previews = mutableListOf<String>()
+        var mtzPath: String? = null
+        var mtzSize = 0L
+
+        runCatching {
+            client.newCall(treeReq).execute().use { resp ->
+                if (!resp.isSuccessful) return@use
+                val body = resp.body?.string() ?: return@use
+                val tree = JSONObject(body).optJSONArray("tree") ?: return@use
+                for (i in 0 until tree.length()) {
+                    val obj = tree.getJSONObject(i)
+                    if (obj.optString("type") != "blob") continue
+                    val path = obj.optString("path")
+                    val low = path.lowercase()
+                    if (mtzPath == null && low.endsWith(".mtz")) {
+                        mtzPath = path
+                        mtzSize = obj.optLong("size", 0L)
+                    } else if (
+                        previews.size < 6 &&
+                        (low.contains("preview") || low.contains("screenshot")) &&
+                        (low.endsWith(".png") || low.endsWith(".jpg") || low.endsWith(".jpeg") || low.endsWith(".webp"))
+                    ) {
+                        previews.add("https://raw.githubusercontent.com/$fullName/$branch/$path")
+                    }
+                }
+            }
+        }
+
+        // Skip repos without real screenshots
+        if (previews.isEmpty()) return null
+
         val name = repo.optString("name", fullName)
         val desc = repo.optString("description", "").takeIf { it != "null" }.orEmpty()
-        val topics = repo.optJSONArray("topics")?.let { arr ->
-            (0 until arr.length()).mapNotNull { arr.optString(it).takeIf { s -> s.isNotBlank() } }
-        } ?: emptyList()
         val owner = repo.optJSONObject("owner")?.optString("login", "Topluluk") ?: "Topluluk"
         val licenseObj = repo.optJSONObject("license")
         val license = licenseObj?.optString("spdx_id", "Açık Kaynak")
             ?.takeIf { it.isNotBlank() && it != "NOASSERTION" && it != "null" }
             ?: "Açık Kaynak"
-        val combined = "$name $desc ${topics.joinToString(" ")}".lowercase()
+        val combined = "$name $desc".lowercase()
         val categories = inferCategories(combined)
         val id = "gh-${fullName.lowercase().replace(Regex("[^a-z0-9]+"), "-").trim('-')}"
         val cleanTitle = name.replace(Regex("[-_]+"), " ").trim()
@@ -263,19 +310,19 @@ class ThemeRepository(private val context: Context) {
             id = id,
             title = cleanTitle,
             author = owner,
-            description = desc.ifBlank { "$owner tarafından paylaşılan açık kaynak HyperOS/MIUI projesi." },
+            description = desc.ifBlank { "$owner tarafından paylaşılan ekran görüntülü HyperOS/MIUI teması." },
             categories = categories,
-            tags = (topics.take(5) + categories.map { it.lowercase() }).distinct(),
+            tags = (listOf("tema", "ekran-goruntulu") + categories.map { it.lowercase() }).distinct(),
             version = "GitHub",
             romSupport = inferRom(combined),
             sourceType = SourceType.OPEN_SOURCE,
             sourceName = "GitHub",
             license = license,
             stars = repo.optInt("stargazers_count", 0),
-            fileSizeBytes = 0L,
+            fileSizeBytes = mtzSize,
             updatedAt = repo.optString("pushed_at", "").take(10),
-            previewImages = listOf("https://opengraph.githubassets.com/1/$fullName"),
-            downloadUrl = "",
+            previewImages = previews,
+            downloadUrl = mtzPath?.let { "https://raw.githubusercontent.com/$fullName/$branch/$it" } ?: "",
             storeUrl = "",
             repoUrl = repo.optString("html_url", "https://github.com/$fullName"),
             accentHex = pickAccentColor(id),
@@ -356,7 +403,9 @@ class ThemeRepository(private val context: Context) {
     }
 
     companion object {
-        private const val PREFS_NAME = "hyperosthemes_prefs"
+        const val DEFAULT_REMOTE_CATALOG_URL =
+            "https://raw.githubusercontent.com/kutaykut/HyperOSThemes/main/catalog/themes.json"
+        private const val PREFS_NAME = "hyperosthemes_prefs_v2"
         private const val KEY_REMOTE_URL = "remote_catalog_url"
         private const val KEY_LIVE_GITHUB = "live_github_scan"
         private const val KEY_DARK_THEME = "dark_theme"

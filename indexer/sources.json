@@ -1,10 +1,54 @@
 {
+  "github_theme_repos": [
+    "mcxiaochenn/mtz-themes",
+    "aWorldBreaker/MTZ-Theme-Xiaomi",
+    "Eikanya/Miui-theme"
+  ],
+  "theme_manifest_repos": [
+    {
+      "repo": "MIUI-Dev/ThemeManifest",
+      "branch": "gh-pages",
+      "manifest_path": "allthemes.json"
+    }
+  ],
   "github_queries": [
-    "topic:hyperos-theme",
-    "topic:miui-theme mtz",
-    "\"hyperos\" \"mtz\" in:name,description"
+    "\"hyperos\" \"mtz\" theme in:name,description",
+    "\"miui\" \"mtz\" theme in:name,description"
   ],
   "custom_json_feeds": [],
   "max_repos_per_query": 20,
-  "excluded_repos": []
+  "excluded_keywords": [
+    "editor",
+    "studio",
+    "maker",
+    "builder",
+    "converter",
+    "extractor",
+    "xposed",
+    "lsposed",
+    "libxposed",
+    "applier",
+    "tester",
+    "patcher",
+    "bootanim",
+    "crack",
+    "unlock",
+    "composer",
+    "plugin",
+    "extension",
+    "magisk",
+    "iconpack2mtz",
+    "iconpack-to-mtz",
+    "downloader",
+    "browser",
+    "generator",
+    "directory",
+    "module",
+    "xml required",
+    "font-mtz",
+    "perfect-icons"
+  ],
+  "excluded_repos": [
+    "hyperos-themes/download"
+  ]
 }
