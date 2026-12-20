@@ -1,7 +1,7 @@
 {
-  "schemaVersion": 1,
-  "generatedAt": "2026-12-20T02:45:41Z",
-  "sourceSummary": "Otomatik açık kaynak taraması + HyperOSThemes JSON katalog (23 tema)",
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-20T11:21:46Z",
+  "sourceSummary": "Doğrulanmış ekran görüntülü 8 tema (araçlar/editörler filtrelendi)",
   "categories": [
     "Koyu Mod",
     "Minimal",
