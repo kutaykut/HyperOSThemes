@@ -1,8 +1,9 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T03:58:58Z",
-  "sourceSummary": "Doğrulanmış ekran görüntülü 8 tema (araçlar/editörler filtrelendi)",
+  "generatedAt": "2027-01-02T12:46:24Z",
+  "sourceSummary": "Doğrulanmış ekran görüntülü 10 tema (araçlar/editörler filtrelendi)",
   "categories": [
+    "AMOLED",
     "Koyu Mod",
     "Minimal",
     "Renkli",
@@ -45,6 +46,70 @@
       "downloadUrl": "https://raw.githubusercontent.com/mcxiaochenn/mtz-themes/main/themes/dusk-round/DuskRound-HyperOS-v1.2.mtz",
       "storeUrl": "",
       "repoUrl": "https://github.com/mcxiaochenn/mtz-themes",
+      "accentHex": "#38BDF8",
+      "secondaryHex": "#0F172A"
+    },
+    {
+      "id": "ghmtz-shauryadesai176-ship-it-project-spider-spiderman-clock-4x2",
+      "title": "SpiderMan Clock 4x2",
+      "author": "shauryadesai176-ship-it",
+      "description": "shauryadesai176-ship-it tarafından paylaşılan gerçek MTZ tema paketi (SpiderMan_Clock_4x2.mtz). Ekran görüntüleri doğrudan paketin önizleme klasöründen alınmıştır.",
+      "categories": [
+        "AMOLED"
+      ],
+      "tags": [
+        "amoled",
+        "gercek-tema",
+        "hyperos",
+        "mtz"
+      ],
+      "version": "1.0",
+      "romSupport": "HyperOS / MIUI",
+      "sourceType": "OPEN_SOURCE",
+      "sourceName": "GitHub MTZ",
+      "license": "Topluluk",
+      "stars": 0,
+      "fileSizeBytes": 261948,
+      "updatedAt": "2027-01-02",
+      "previewImages": [
+        "https://raw.githubusercontent.com/shauryadesai176-ship-it/Project-Spider/main/dist/wallpapers/default_lock_wallpaper.jpg",
+        "https://raw.githubusercontent.com/shauryadesai176-ship-it/Project-Spider/main/dist/wallpapers/default_wallpaper.jpg"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/shauryadesai176-ship-it/Project-Spider/main/dist/SpiderMan_Clock_4x2.mtz",
+      "storeUrl": "",
+      "repoUrl": "https://github.com/shauryadesai176-ship-it/Project-Spider",
+      "accentHex": "#38BDF8",
+      "secondaryHex": "#0F172A"
+    },
+    {
+      "id": "ghmtz-shauryadesai176-ship-it-project-spider-spiderman-horizonweb-k20pro",
+      "title": "SpiderMan HorizonWeb K20Pro",
+      "author": "shauryadesai176-ship-it",
+      "description": "shauryadesai176-ship-it tarafından paylaşılan gerçek MTZ tema paketi (SpiderMan_HorizonWeb_K20Pro.mtz). Ekran görüntüleri doğrudan paketin önizleme klasöründen alınmıştır.",
+      "categories": [
+        "AMOLED"
+      ],
+      "tags": [
+        "amoled",
+        "gercek-tema",
+        "hyperos",
+        "mtz"
+      ],
+      "version": "1.0",
+      "romSupport": "HyperOS / MIUI",
+      "sourceType": "OPEN_SOURCE",
+      "sourceName": "GitHub MTZ",
+      "license": "Topluluk",
+      "stars": 0,
+      "fileSizeBytes": 12012128,
+      "updatedAt": "2027-01-02",
+      "previewImages": [
+        "https://raw.githubusercontent.com/shauryadesai176-ship-it/Project-Spider/main/dist/wallpapers/default_lock_wallpaper.jpg",
+        "https://raw.githubusercontent.com/shauryadesai176-ship-it/Project-Spider/main/dist/wallpapers/default_wallpaper.jpg"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/shauryadesai176-ship-it/Project-Spider/main/dist/SpiderMan_HorizonWeb_K20Pro.mtz",
+      "storeUrl": "",
+      "repoUrl": "https://github.com/shauryadesai176-ship-it/Project-Spider",
       "accentHex": "#38BDF8",
       "secondaryHex": "#0F172A"
     },
